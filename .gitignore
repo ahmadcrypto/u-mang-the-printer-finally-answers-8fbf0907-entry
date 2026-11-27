@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+dist/
+out/
+
+# Logs and editor files
+*.log
+*.tar.gz
+.DS_Store
+.vscode/
+.idea/
+
+# Local verification output (the grader writes to /output instead)
+output/
+
+
+
+
+
+
+
+
